@@ -1,0 +1,312 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\day07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\questionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\questionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\answerlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\answerlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\practiceexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\practiceexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\exameventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\exameventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\chooseallquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\chooseallquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\truefalsequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\truefalsequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\chooseonequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\chooseonequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|d:\\c#\\day07\\day07\\exammode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E00293-57FE-BCF6-C9CF-D205C4962FCD}|day07\\day07.csproj|solutionrelative:day07\\exammode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\Repository.cs",
+              "RelativeDocumentMoniker": "day07\\Repository.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\Repository.cs",
+              "RelativeToolTip": "day07\\Repository.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:00:16.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExamEventArgs.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\ExamEventArgs.cs",
+              "RelativeDocumentMoniker": "day07\\ExamEventArgs.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\ExamEventArgs.cs",
+              "RelativeToolTip": "day07\\ExamEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:56:43.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\Exam.cs",
+              "RelativeDocumentMoniker": "day07\\Exam.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\Exam.cs",
+              "RelativeToolTip": "day07\\Exam.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:48:06.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "day07\\ClassDiagram1.cd",
+              "ToolTip": "D:\\c#\\day07\\day07\\ClassDiagram1.cd",
+              "RelativeToolTip": "day07\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-03-06T13:40:57.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnswerList.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\AnswerList.cs",
+              "RelativeDocumentMoniker": "day07\\AnswerList.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\AnswerList.cs",
+              "RelativeToolTip": "day07\\AnswerList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:52:18.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\Answer.cs",
+              "RelativeDocumentMoniker": "day07\\Answer.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\Answer.cs",
+              "RelativeToolTip": "day07\\Answer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:38:01.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\Program.cs",
+              "RelativeDocumentMoniker": "day07\\Program.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\Program.cs*",
+              "RelativeToolTip": "day07\\Program.cs*",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAJ8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:34:55.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuestionList.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\QuestionList.cs",
+              "RelativeDocumentMoniker": "day07\\QuestionList.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\QuestionList.cs",
+              "RelativeToolTip": "day07\\QuestionList.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:45:09.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\Subject.cs",
+              "RelativeDocumentMoniker": "day07\\Subject.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\Subject.cs",
+              "RelativeToolTip": "day07\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:55:20.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PracticeExam.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\PracticeExam.cs",
+              "RelativeDocumentMoniker": "day07\\PracticeExam.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\PracticeExam.cs",
+              "RelativeToolTip": "day07\\PracticeExam.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:51:57.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FinalExam.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\FinalExam.cs",
+              "RelativeDocumentMoniker": "day07\\FinalExam.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\FinalExam.cs",
+              "RelativeToolTip": "day07\\FinalExam.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:52:53.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\Question.cs",
+              "RelativeDocumentMoniker": "day07\\Question.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\Question.cs",
+              "RelativeToolTip": "day07\\Question.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:34:14.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\Student.cs",
+              "RelativeDocumentMoniker": "day07\\Student.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\Student.cs",
+              "RelativeToolTip": "day07\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:56:06.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChooseAllQuestion.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\ChooseAllQuestion.cs",
+              "RelativeDocumentMoniker": "day07\\ChooseAllQuestion.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\ChooseAllQuestion.cs",
+              "RelativeToolTip": "day07\\ChooseAllQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:41:50.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrueFalseQuestion.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\TrueFalseQuestion.cs",
+              "RelativeDocumentMoniker": "day07\\TrueFalseQuestion.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\TrueFalseQuestion.cs",
+              "RelativeToolTip": "day07\\TrueFalseQuestion.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:36:38.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChooseOneQuestion.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\ChooseOneQuestion.cs",
+              "RelativeDocumentMoniker": "day07\\ChooseOneQuestion.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\ChooseOneQuestion.cs",
+              "RelativeToolTip": "day07\\ChooseOneQuestion.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:40:10.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExamMode.cs",
+              "DocumentMoniker": "D:\\c#\\day07\\day07\\ExamMode.cs",
+              "RelativeDocumentMoniker": "day07\\ExamMode.cs",
+              "ToolTip": "D:\\c#\\day07\\day07\\ExamMode.cs",
+              "RelativeToolTip": "day07\\ExamMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:32:10.416Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

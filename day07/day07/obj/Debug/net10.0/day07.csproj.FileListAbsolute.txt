@@ -1,0 +1,14 @@
+D:\c#\day07\day07\bin\Debug\net10.0\day07.exe
+D:\c#\day07\day07\bin\Debug\net10.0\day07.deps.json
+D:\c#\day07\day07\bin\Debug\net10.0\day07.runtimeconfig.json
+D:\c#\day07\day07\bin\Debug\net10.0\day07.dll
+D:\c#\day07\day07\bin\Debug\net10.0\day07.pdb
+D:\c#\day07\day07\obj\Debug\net10.0\day07.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\day07\day07\obj\Debug\net10.0\day07.AssemblyInfoInputs.cache
+D:\c#\day07\day07\obj\Debug\net10.0\day07.AssemblyInfo.cs
+D:\c#\day07\day07\obj\Debug\net10.0\day07.csproj.CoreCompileInputs.cache
+D:\c#\day07\day07\obj\Debug\net10.0\day07.dll
+D:\c#\day07\day07\obj\Debug\net10.0\refint\day07.dll
+D:\c#\day07\day07\obj\Debug\net10.0\day07.pdb
+D:\c#\day07\day07\obj\Debug\net10.0\day07.genruntimeconfig.cache
+D:\c#\day07\day07\obj\Debug\net10.0\ref\day07.dll

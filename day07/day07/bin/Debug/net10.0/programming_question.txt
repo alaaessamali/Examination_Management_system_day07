@@ -1,0 +1,50 @@
+Question: Q1
+Body: C++ supports Object Oriented Programming?
+Marks: 5
+Correct Answer: 1. True
+--------------------------------------------------
+Question: Q2
+Body: Which keyword creates a class in C++?
+Marks: 5
+Correct Answer: 1. class
+--------------------------------------------------
+Question: Q3
+Body: Which are OOP principles?
+Marks: 5
+Correct Answers: 1. Encapsulation 2. Polymorphism 3. Inheritance 
+--------------------------------------------------
+Question: Q4
+Body: C++ is a compiled language?
+Marks: 5
+Correct Answer: 1. True
+--------------------------------------------------
+Question: Q5
+Body: Which symbol is used for single line comment?
+Marks: 5
+Correct Answer: 1. //
+--------------------------------------------------
+Question: Q6
+Body: Which data type stores decimal numbers?
+Marks: 5
+Correct Answer: 1. int
+--------------------------------------------------
+Question: Q7
+Body: Polymorphism means many forms.
+Marks: 5
+Correct Answer: 1. True
+--------------------------------------------------
+Question: Q8
+Body: Which keyword is used for inheritance?
+Marks: 5
+Correct Answer: 1. extends
+--------------------------------------------------
+Question: Q9
+Body: Which are data structures?
+Marks: 5
+Correct Answers: 1. Stack 2. Queue 3. Array 
+--------------------------------------------------
+Question: Q10
+Body: Pointer stores address of variable.
+Marks: 5
+Correct Answer: 1. True
+--------------------------------------------------
